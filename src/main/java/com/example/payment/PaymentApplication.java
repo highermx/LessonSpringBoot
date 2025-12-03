@@ -6,7 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class PaymentApplication {
     public static void main(String[] args) {
-        //старт
+        //старт123
         SpringApplication.run(PaymentApplication.class, args);
     }
 }
