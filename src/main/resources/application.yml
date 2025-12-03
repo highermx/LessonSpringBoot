@@ -1,0 +1,5 @@
+payment:
+  currency: rub
+
+server:
+  port: 8080
